@@ -1,0 +1,91 @@
+@font-face {
+    font-family: 'armata';
+    src: url('../fonts/Armata-Regular.ttf;');
+}
+
+:root{
+    --utama: red;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'armata';
+}
+
+body{
+    background: var(--utama);
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+}
+
+.form{
+    background: white;
+    padding: 2rem 1rem;
+    width: 18rem;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    position: absolute;
+    top: 15%;
+    right: 38%;
+    border-radius: 15px;
+    border: 1.8px solid black;
+    box-shadow: 6px 6px 0px black;
+}
+
+h1{
+    text-align: center;
+}
+
+.input{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.submit{
+    flex: 1 0 auto;
+    /* width: max-content; */
+    background: var(--utama);
+    outline: none;
+    border: 2px solid black;
+    padding: 5px;
+    font-size: medium;
+    color: white;
+    transition: all 0.2s ease-in;
+    cursor: pointer;
+}
+.submit:hover{
+    transform: translateY(-5px);
+    box-shadow: 3px 3px 0 black;
+}
+.submit:active{
+    transform: none;
+    box-shadow: none;
+}
+
+
+label{
+    display: flex;
+    flex-direction: column;
+    gap: 2.5px;
+    font-weight: 600;
+}
+
+label input{
+    box-sizing: border-box;
+    padding: 7px;
+    outline: none;
+    border: 2px solid black;
+    transition: all 0.2s ease;
+}
+
+label input::placeholder{
+    font-weight: 400;
+}
+
+label input:focus{
+    box-shadow: 3px 3px 0 black;
+}
